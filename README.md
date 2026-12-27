@@ -62,3 +62,4 @@ Turn off the long default transition duration in preferences before your first p
 Movavi and Slideshow Maker are trademarks of Movavi Software Limited. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:22fbb26c67 -->
+
